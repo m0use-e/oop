@@ -28,7 +28,7 @@ public class ArrayTabulatedFunction implements TabulatedFunction {
 
     public ArrayTabulatedFunction(double leftX, double rightX, double[] values) {
         if (leftX >= rightX) {
-            throw new IllegalArgumentException("Left boarder must be less that right");
+            throw new IllegalArgumentException("Left  boarder must be less that right");
         }
         if (values.length < 2) {
             throw new IllegalArgumentException("Count of points must be more than two");
